@@ -1,0 +1,722 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="FlowPro Plumbing — Professional plumbing services. Available 24/7 for emergency repairs, installations, and maintenance. Licensed & insured." />
+  <title>FlowPro Plumbing | Professional Plumbing Services</title>
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- Tailwind Config -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            navy:   '#0a1628',
+            copper: '#c8732a',
+            cream:  '#f5f0e8',
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body>
+
+<!-- ================================================
+     MOBILE MENU OVERLAY
+     ================================================ -->
+<div id="mobileMenu" class="mobile-menu" role="dialog" aria-modal="true" aria-label="Navigation menu">
+  <nav>
+    <a href="#services">Services</a>
+    <a href="#why-us">Why Us</a>
+    <a href="#process">How We Work</a>
+    <a href="#testimonials">Reviews</a>
+    <a href="#pricing">Pricing</a>
+    <a href="#contact" class="btn btn-primary mt-4">Get a Free Quote</a>
+  </nav>
+</div>
+
+<!-- ================================================
+     NAVIGATION
+     ================================================ -->
+<header id="navbar" role="banner">
+  <div class="container">
+    <div class="nav-inner">
+
+      <!-- Logo -->
+      <a href="#" class="nav-logo" aria-label="FlowPro Plumbing Home">
+        <div class="logo-icon" aria-hidden="true">🔧</div>
+        <span class="logo-text">Flow<span>Pro</span></span>
+      </a>
+
+      <!-- Desktop Links -->
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="#services">Services</a>
+        <a href="#why-us">Why Us</a>
+        <a href="#process">How We Work</a>
+        <a href="#testimonials">Reviews</a>
+        <a href="#pricing">Pricing</a>
+      </nav>
+
+      <!-- CTA -->
+      <a href="#contact" class="btn btn-primary nav-cta">Free Quote</a>
+
+      <!-- Hamburger -->
+      <button id="hamburger" class="hamburger" aria-label="Toggle menu" aria-expanded="false" aria-controls="mobileMenu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+    </div>
+  </div>
+</header>
+
+<!-- ================================================
+     HERO SECTION
+     ================================================ -->
+<section id="hero" aria-label="Hero">
+  <div class="hero-bg-pattern" aria-hidden="true"></div>
+  <div class="hero-pipes" aria-hidden="true"></div>
+
+  <div class="container hero-content">
+    <div class="hero-badge hero-animate">
+      <span class="dot" aria-hidden="true"></span>
+      <span>Licensed &amp; Insured · Since 1998</span>
+    </div>
+
+    <h1 class="hero-heading hero-animate">
+      EXPERT<br>
+      <span class="accent">PLUMBING</span><br>
+      <span class="outline">SOLUTIONS</span>
+    </h1>
+
+    <p class="hero-description hero-animate">
+      Fast, reliable, and affordable plumbing services for homes and businesses. 
+      From emergency repairs to full system installations — we've got you covered.
+    </p>
+
+    <div class="hero-actions hero-animate">
+      <a href="#contact" class="btn btn-primary">
+        <span>Get a Free Quote</span>
+        <span aria-hidden="true">→</span>
+      </a>
+      <a href="tel:+15559876543" class="btn btn-outline">
+        <span aria-hidden="true">📞</span>
+        <span>(555) 987-6543</span>
+      </a>
+    </div>
+
+    <div class="hero-stats hero-animate">
+      <div class="stat-item">
+        <div class="stat-number" data-counter data-target="3500" data-suffix="+">0</div>
+        <div class="stat-label">Jobs Completed</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-number" data-counter data-target="25" data-suffix="yrs">0</div>
+        <div class="stat-label">In Business</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-number" data-counter data-target="98" data-suffix="%">0</div>
+        <div class="stat-label">Satisfaction Rate</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-number" data-counter data-target="24" data-suffix="/7">0</div>
+        <div class="stat-label">Emergency Service</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Emergency Strip -->
+<div class="emergency-strip" role="complementary" aria-label="Emergency contact">
+  <div class="container emergency-inner">
+    <span>🚨 24/7 EMERGENCY PLUMBING</span>
+    <span aria-hidden="true">—</span>
+    <a href="tel:+15559876543" aria-label="Call our emergency line: 555-987-6543">(555) 987-6543</a>
+    <span aria-hidden="true">—</span>
+    <span>FAST RESPONSE GUARANTEED</span>
+  </div>
+</div>
+
+<!-- ================================================
+     TRUST BADGES
+     ================================================ -->
+<section id="trust" aria-label="Trust and credentials">
+  <div class="container">
+    <div class="trust-grid">
+      <div class="trust-item reveal">
+        <div class="trust-icon" aria-hidden="true">🏅</div>
+        <p>Licensed & Certified</p>
+      </div>
+      <div class="trust-item reveal reveal-delay-1">
+        <div class="trust-icon" aria-hidden="true">🛡️</div>
+        <p>Fully Insured</p>
+      </div>
+      <div class="trust-item reveal reveal-delay-2">
+        <div class="trust-icon" aria-hidden="true">⚡</div>
+        <p>Same-Day Service</p>
+      </div>
+      <div class="trust-item reveal reveal-delay-3">
+        <div class="trust-icon" aria-hidden="true">💰</div>
+        <p>Upfront Pricing</p>
+      </div>
+      <div class="trust-item reveal reveal-delay-4">
+        <div class="trust-icon" aria-hidden="true">🔒</div>
+        <p>Workmanship Guarantee</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================================================
+     SERVICES SECTION
+     ================================================ -->
+<section id="services" aria-labelledby="services-heading">
+  <div class="container">
+    <div class="services-header">
+      <div>
+        <span class="section-tag">What We Do</span>
+        <h2 class="section-title" id="services-heading">Our Services</h2>
+        <p class="section-subtitle">
+          From routine maintenance to complex commercial installations, we deliver quality you can trust.
+        </p>
+      </div>
+      <a href="#contact" class="btn btn-dark flex-shrink-0">View All Services →</a>
+    </div>
+
+    <div class="services-grid">
+
+      <article class="service-card reveal">
+        <div class="service-icon" aria-hidden="true">🚿</div>
+        <h3>Emergency Repairs</h3>
+        <p>Burst pipes, severe leaks, or blocked drains — our rapid-response team is on call around the clock to resolve critical issues fast.</p>
+        <a href="#contact" class="service-link">
+          Book Now <span class="arrow" aria-hidden="true">→</span>
+        </a>
+      </article>
+
+      <article class="service-card reveal reveal-delay-1">
+        <div class="service-icon" aria-hidden="true">🛁</div>
+        <h3>Bathroom & Kitchen</h3>
+        <p>Complete fixture installations, renovations, and upgrades. Sinks, toilets, showers, bathtubs — installed to perfection.</p>
+        <a href="#contact" class="service-link">
+          Learn More <span class="arrow" aria-hidden="true">→</span>
+        </a>
+      </article>
+
+      <article class="service-card reveal reveal-delay-2">
+        <div class="service-icon" aria-hidden="true">🔥</div>
+        <h3>Water Heater Services</h3>
+        <p>Installation, repair, and maintenance of traditional tank and modern tankless water heaters for reliable hot water all year.</p>
+        <a href="#contact" class="service-link">
+          Learn More <span class="arrow" aria-hidden="true">→</span>
+        </a>
+      </article>
+
+      <article class="service-card reveal">
+        <div class="service-icon" aria-hidden="true">💧</div>
+        <h3>Leak Detection</h3>
+        <p>Advanced non-invasive leak detection technology to pinpoint hidden leaks in walls, floors, and underground pipes.</p>
+        <a href="#contact" class="service-link">
+          Learn More <span class="arrow" aria-hidden="true">→</span>
+        </a>
+      </article>
+
+      <article class="service-card reveal reveal-delay-1">
+        <div class="service-icon" aria-hidden="true">🏗️</div>
+        <h3>New Construction</h3>
+        <p>Full plumbing systems for new builds. We work with contractors and homeowners from blueprint to final inspection.</p>
+        <a href="#contact" class="service-link">
+          Learn More <span class="arrow" aria-hidden="true">→</span>
+        </a>
+      </article>
+
+      <article class="service-card reveal reveal-delay-2">
+        <div class="service-icon" aria-hidden="true">🌿</div>
+        <h3>Drain Cleaning</h3>
+        <p>Professional hydro-jetting and snaking services to clear blockages and restore full flow to your drain system.</p>
+        <a href="#contact" class="service-link">
+          Learn More <span class="arrow" aria-hidden="true">→</span>
+        </a>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ================================================
+     WHY CHOOSE US
+     ================================================ -->
+<section id="why-us" aria-labelledby="why-heading">
+  <div class="why-us-bg" aria-hidden="true"></div>
+  <div class="container">
+    <div class="why-us-grid">
+
+      <div>
+        <span class="section-tag">Why FlowPro</span>
+        <h2 class="section-title light" id="why-heading">The Standard Others Try to Match</h2>
+        <p class="section-subtitle light">
+          We believe great plumbing is about more than pipes. It's about trust, transparency, and treating your home like our own.
+        </p>
+
+        <ul class="features-list">
+          <li class="feature-item reveal">
+            <span class="feature-num">01</span>
+            <div class="feature-content">
+              <h4>Certified Master Plumbers</h4>
+              <p>Every technician is state-licensed, background-checked, and undergoes ongoing training in the latest techniques.</p>
+            </div>
+          </li>
+          <li class="feature-item reveal reveal-delay-1">
+            <span class="feature-num">02</span>
+            <div class="feature-content">
+              <h4>Transparent, Upfront Pricing</h4>
+              <p>No hidden fees, no surprises. You approve the quote before we touch a single pipe — guaranteed.</p>
+            </div>
+          </li>
+          <li class="feature-item reveal reveal-delay-2">
+            <span class="feature-num">03</span>
+            <div class="feature-content">
+              <h4>2-Year Workmanship Warranty</h4>
+              <p>We stand behind every job with a full two-year warranty on parts and labor. Your peace of mind is our priority.</p>
+            </div>
+          </li>
+          <li class="feature-item reveal reveal-delay-3">
+            <span class="feature-num">04</span>
+            <div class="feature-content">
+              <h4>Eco-Friendly Practices</h4>
+              <p>We use water-efficient fixtures and sustainable methods to reduce your environmental footprint and utility bills.</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+
+      <div class="why-us-visual reveal reveal-delay-2">
+        <div class="big-card">
+          <div class="big-number" data-counter data-target="98" data-suffix="%">0%</div>
+          <div class="big-label" style="color:rgba(255,255,255,0.6)">Customer Satisfaction Rate</div>
+
+          <div class="mini-cards" style="margin-top:1.5rem">
+            <div class="mini-card">
+              <div class="num" data-counter data-target="3500" data-suffix="+">0</div>
+              <div class="lbl">Jobs Done</div>
+            </div>
+            <div class="mini-card">
+              <div class="num" data-counter data-target="25" data-suffix="yr">0</div>
+              <div class="lbl">Experience</div>
+            </div>
+            <div class="mini-card">
+              <div class="num" data-counter data-target="47" data-suffix="">0</div>
+              <div class="lbl">Technicians</div>
+            </div>
+            <div class="mini-card">
+              <div class="num" data-counter data-target="4" data-suffix=".9★">0</div>
+              <div class="lbl">Google Rating</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ================================================
+     HOW WE WORK (PROCESS)
+     ================================================ -->
+<section id="process" aria-labelledby="process-heading">
+  <div class="container">
+    <div class="process-header">
+      <span class="section-tag">Our Process</span>
+      <h2 class="section-title" id="process-heading">Simple. Fast. Reliable.</h2>
+      <p class="section-subtitle">Getting your plumbing fixed is easier than you think. Here's how it works.</p>
+    </div>
+
+    <div class="process-steps">
+      <div class="step-card reveal">
+        <div class="step-number" aria-hidden="true">1</div>
+        <h3>Call or Book Online</h3>
+        <p>Reach us 24/7 by phone or submit a request through our website. Tell us what's happening.</p>
+      </div>
+      <div class="step-card reveal reveal-delay-1">
+        <div class="step-number" aria-hidden="true">2</div>
+        <h3>Free Diagnosis</h3>
+        <p>A certified plumber arrives promptly, assesses the issue, and provides a detailed upfront quote.</p>
+      </div>
+      <div class="step-card reveal reveal-delay-2">
+        <div class="step-number" aria-hidden="true">3</div>
+        <h3>You Approve</h3>
+        <p>You decide if you want to proceed. No pressure, no obligation. Your approval starts the work.</p>
+      </div>
+      <div class="step-card reveal reveal-delay-3">
+        <div class="step-number" aria-hidden="true">4</div>
+        <h3>We Fix It Right</h3>
+        <p>Our plumber completes the work cleanly and efficiently — and we back it with our 2-year warranty.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================================================
+     TESTIMONIALS
+     ================================================ -->
+<section id="testimonials" aria-labelledby="testimonials-heading">
+  <div class="container">
+    <div class="testimonials-header reveal">
+      <span class="section-tag">Customer Reviews</span>
+      <h2 class="section-title" id="testimonials-heading">What Our Customers Say</h2>
+      <p class="section-subtitle">Don't take our word for it — hear from the thousands of homeowners and businesses we've helped.</p>
+    </div>
+
+    <div class="testimonials-grid">
+
+      <div class="testimonial-card reveal">
+        <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+        <blockquote>"FlowPro responded to my burst pipe at 2 AM and had it fixed within the hour. Absolutely incredible service. I won't call anyone else."</blockquote>
+        <div class="reviewer">
+          <div class="reviewer-avatar" aria-hidden="true">MJ</div>
+          <div>
+            <div class="reviewer-name">Marcus Johnson</div>
+            <div class="reviewer-location">Homeowner · Denver, CO</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonial-card reveal reveal-delay-1">
+        <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+        <blockquote>"We used FlowPro for our restaurant's full kitchen plumbing overhaul. On time, on budget, and the quality is outstanding. Highly recommended!"</blockquote>
+        <div class="reviewer">
+          <div class="reviewer-avatar" aria-hidden="true">SA</div>
+          <div>
+            <div class="reviewer-name">Sofia Andersson</div>
+            <div class="reviewer-location">Restaurant Owner · Austin, TX</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonial-card reveal reveal-delay-2">
+        <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+        <blockquote>"The technician was polite, explained everything clearly, and left my bathroom spotless. The pricing was fair and exactly what they quoted. Perfect experience."</blockquote>
+        <div class="reviewer">
+          <div class="reviewer-avatar" aria-hidden="true">LP</div>
+          <div>
+            <div class="reviewer-name">Leah Patel</div>
+            <div class="reviewer-location">Homeowner · Chicago, IL</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonial-card reveal">
+        <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+        <blockquote>"We've used FlowPro for all three of our commercial properties. They're always responsive, professional, and their work lasts. Our go-to plumbing company."</blockquote>
+        <div class="reviewer">
+          <div class="reviewer-avatar" aria-hidden="true">DK</div>
+          <div>
+            <div class="reviewer-name">David Kim</div>
+            <div class="reviewer-location">Property Manager · Seattle, WA</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonial-card reveal reveal-delay-1">
+        <div class="stars" aria-label="4 out of 5 stars">★★★★★</div>
+        <blockquote>"Found a mysterious leak behind my wall — they used non-invasive detection tech, found it fast, and fixed it without tearing up the whole bathroom. Impressed."</blockquote>
+        <div class="reviewer">
+          <div class="reviewer-avatar" aria-hidden="true">RC</div>
+          <div>
+            <div class="reviewer-name">Rachel Chen</div>
+            <div class="reviewer-location">Homeowner · Portland, OR</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonial-card reveal reveal-delay-2">
+        <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+        <blockquote>"New water heater installed in just 3 hours. The technician was friendly, the price was competitive, and I've had zero issues in 18 months. Five stars!"</blockquote>
+        <div class="reviewer">
+          <div class="reviewer-avatar" aria-hidden="true">TW</div>
+          <div>
+            <div class="reviewer-name">Thomas Wright</div>
+            <div class="reviewer-location">Homeowner · Phoenix, AZ</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ================================================
+     PRICING
+     ================================================ -->
+<section id="pricing" aria-labelledby="pricing-heading">
+  <div class="container">
+    <div class="pricing-header reveal">
+      <span class="section-tag">Transparent Pricing</span>
+      <h2 class="section-title" id="pricing-heading">Service Plans</h2>
+      <p class="section-subtitle">Choose the right plan for your home or business. All plans include our workmanship guarantee.</p>
+    </div>
+
+    <div class="pricing-grid">
+
+      <div class="price-card reveal">
+        <div class="price-plan">Basic</div>
+        <div class="price-value">
+          <span class="price-currency">$</span>
+          <span class="price-amount" data-monthly="89" data-annual="71">89</span>
+          <span class="price-period">/service call</span>
+        </div>
+        <p class="price-desc">Perfect for routine fixes, inspections, and minor repairs for homeowners.</p>
+        <ul class="price-features">
+          <li><span class="check" aria-hidden="true">✓</span> Diagnostic inspection</li>
+          <li><span class="check" aria-hidden="true">✓</span> Minor leak repair</li>
+          <li><span class="check" aria-hidden="true">✓</span> Drain unclogging</li>
+          <li><span class="check" aria-hidden="true">✓</span> 90-day workmanship warranty</li>
+          <li><span class="check" aria-hidden="true">✓</span> Upfront pricing</li>
+        </ul>
+        <a href="#contact" class="btn btn-dark" style="width:100%;justify-content:center;display:flex">Book Basic</a>
+      </div>
+
+      <div class="price-card featured reveal reveal-delay-1">
+        <div class="featured-badge">Most Popular</div>
+        <div class="price-plan">Pro</div>
+        <div class="price-value">
+          <span class="price-currency">$</span>
+          <span class="price-amount" data-monthly="179" data-annual="143">179</span>
+          <span class="price-period">/service call</span>
+        </div>
+        <p class="price-desc">Comprehensive service for homeowners who want priority scheduling and full coverage.</p>
+        <ul class="price-features">
+          <li><span class="check" aria-hidden="true">✓</span> Everything in Basic</li>
+          <li><span class="check" aria-hidden="true">✓</span> Priority scheduling (same day)</li>
+          <li><span class="check" aria-hidden="true">✓</span> Complex repairs & installations</li>
+          <li><span class="check" aria-hidden="true">✓</span> Water heater service</li>
+          <li><span class="check" aria-hidden="true">✓</span> 2-year workmanship warranty</li>
+          <li><span class="check" aria-hidden="true">✓</span> Free annual inspection</li>
+        </ul>
+        <a href="#contact" class="btn btn-primary" style="width:100%;justify-content:center;display:flex">Book Pro</a>
+      </div>
+
+      <div class="price-card reveal reveal-delay-2">
+        <div class="price-plan">Commercial</div>
+        <div class="price-value">
+          <span class="price-currency"></span>
+          <span class="price-amount" style="font-size:2.5rem">Custom</span>
+        </div>
+        <p class="price-desc">Tailored solutions for businesses, property managers, and commercial contractors.</p>
+        <ul class="price-features">
+          <li><span class="check" aria-hidden="true">✓</span> Dedicated account manager</li>
+          <li><span class="check" aria-hidden="true">✓</span> Commercial-grade installations</li>
+          <li><span class="check" aria-hidden="true">✓</span> Preventive maintenance plans</li>
+          <li><span class="check" aria-hidden="true">✓</span> Emergency SLA guarantee</li>
+          <li><span class="check" aria-hidden="true">✓</span> Multi-site support</li>
+          <li><span class="check" aria-hidden="true">✓</span> Volume discounts</li>
+        </ul>
+        <a href="#contact" class="btn btn-dark" style="width:100%;justify-content:center;display:flex">Contact Sales</a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ================================================
+     CONTACT SECTION
+     ================================================ -->
+<section id="contact" aria-labelledby="contact-heading">
+  <div class="contact-bg" aria-hidden="true"></div>
+  <div class="container" style="position:relative;z-index:2">
+    <div class="contact-grid">
+
+      <!-- Contact Info -->
+      <div class="contact-info reveal">
+        <span class="section-tag">Get In Touch</span>
+        <h2 class="section-title light" id="contact-heading">Ready to Fix Your Plumbing?</h2>
+        <p class="section-subtitle light">
+          Fill in the form and we'll get back to you within 30 minutes during business hours. For emergencies, call us now.
+        </p>
+
+        <div class="contact-detail">
+          <div class="contact-item">
+            <div class="contact-icon" aria-hidden="true">📞</div>
+            <div class="contact-item-text">
+              <div class="label">Phone</div>
+              <a href="tel:+15559876543" class="value">(555) 987-6543</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon" aria-hidden="true">📧</div>
+            <div class="contact-item-text">
+              <div class="label">Email</div>
+              <a href="mailto:hello@flowproplumbing.com" class="value">hello@flowproplumbing.com</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon" aria-hidden="true">📍</div>
+            <div class="contact-item-text">
+              <div class="label">Service Area</div>
+              <div class="value">Denver Metro &amp; Surrounding</div>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon" aria-hidden="true">🕐</div>
+            <div class="contact-item-text">
+              <div class="label">Hours</div>
+              <div class="value">Mon–Sat 7AM–8PM · Emergency 24/7</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Contact Form -->
+      <div class="contact-form reveal reveal-delay-1">
+        <h3 class="form-title">Request a Quote</h3>
+
+        <form id="contactForm" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="firstName">First Name</label>
+              <input type="text" id="firstName" name="firstName" placeholder="John" required autocomplete="given-name" />
+            </div>
+            <div class="form-group">
+              <label for="lastName">Last Name</label>
+              <input type="text" id="lastName" name="lastName" placeholder="Doe" required autocomplete="family-name" />
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="phone">Phone Number</label>
+              <input type="tel" id="phone" name="phone" placeholder="(555) 000-0000" autocomplete="tel" />
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" name="email" placeholder="john@example.com" required autocomplete="email" />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="service">Service Needed</label>
+            <select id="service" name="service" required>
+              <option value="" disabled selected>Select a service…</option>
+              <option value="emergency">Emergency Repair</option>
+              <option value="bathroom">Bathroom / Kitchen</option>
+              <option value="water-heater">Water Heater</option>
+              <option value="leak">Leak Detection</option>
+              <option value="drain">Drain Cleaning</option>
+              <option value="new-construction">New Construction</option>
+              <option value="commercial">Commercial</option>
+              <option value="other">Other</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="message">Describe the Issue</label>
+            <textarea id="message" name="message" placeholder="Tell us a bit about the problem or what you need…"></textarea>
+          </div>
+
+          <div class="form-submit">
+            <button type="submit" class="btn btn-primary">
+              <span>Send Request</span>
+              <span aria-hidden="true">→</span>
+            </button>
+          </div>
+
+          <div id="formSuccess" class="form-success" role="alert">
+            ✅ Your request has been sent! We'll be in touch within 30 minutes.
+          </div>
+        </form>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ================================================
+     FOOTER
+     ================================================ -->
+<footer id="footer" role="contentinfo">
+  <div class="container">
+    <div class="footer-grid">
+
+      <!-- Brand -->
+      <div class="footer-brand">
+        <a href="#" class="nav-logo" aria-label="FlowPro Plumbing Home">
+          <div class="logo-icon" aria-hidden="true">🔧</div>
+          <span class="logo-text">Flow<span>Pro</span></span>
+        </a>
+        <p>Serving homeowners and businesses with reliable, professional plumbing since 1998. Quality work, honest pricing, every time.</p>
+        <div class="social-links" aria-label="Social media links">
+          <a href="#" class="social-link" aria-label="Facebook">f</a>
+          <a href="#" class="social-link" aria-label="Instagram" style="font-style:italic">in</a>
+          <a href="#" class="social-link" aria-label="Google">G</a>
+          <a href="#" class="social-link" aria-label="Yelp">Y</a>
+        </div>
+      </div>
+
+      <!-- Services -->
+      <nav aria-label="Services links">
+        <div class="footer-heading">Services</div>
+        <ul class="footer-links">
+          <li><a href="#services">Emergency Repairs</a></li>
+          <li><a href="#services">Bathroom &amp; Kitchen</a></li>
+          <li><a href="#services">Water Heaters</a></li>
+          <li><a href="#services">Leak Detection</a></li>
+          <li><a href="#services">Drain Cleaning</a></li>
+          <li><a href="#services">New Construction</a></li>
+        </ul>
+      </nav>
+
+      <!-- Company -->
+      <nav aria-label="Company links">
+        <div class="footer-heading">Company</div>
+        <ul class="footer-links">
+          <li><a href="#why-us">About Us</a></li>
+          <li><a href="#testimonials">Reviews</a></li>
+          <li><a href="#process">How We Work</a></li>
+          <li><a href="#pricing">Pricing</a></li>
+          <li><a href="#contact">Careers</a></li>
+          <li><a href="#">Blog</a></li>
+        </ul>
+      </nav>
+
+      <!-- Contact -->
+      <div>
+        <div class="footer-heading">Contact</div>
+        <ul class="footer-links">
+          <li><a href="tel:+15559876543">(555) 987-6543</a></li>
+          <li><a href="mailto:hello@flowproplumbing.com">hello@flowproplumbing.com</a></li>
+          <li><a href="#contact">Denver Metro Area</a></li>
+          <li><a href="#contact">Mon–Sat 7AM–8PM</a></li>
+          <li><a href="tel:+15559876543" style="color:var(--copper-light);font-weight:600">🚨 24/7 Emergency</a></li>
+        </ul>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2025 FlowPro Plumbing Inc. All rights reserved.</p>
+      <nav class="footer-bottom-links" aria-label="Legal links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+        <a href="#">License #PLB-2847</a>
+      </nav>
+    </div>
+  </div>
+</footer>
+
+<!-- Back to Top -->
+<button id="back-to-top" aria-label="Back to top" title="Back to top">↑</button>
+
+<!-- Main JavaScript -->
+<script src="main.js"></script>
+
+</body>
+</html>
